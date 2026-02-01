@@ -1,0 +1,84 @@
+.smal{
+    font-size: medium;
+}
+
+
+
+
+
+
+
+
+
+
+
+#wcard{
+    width: 300px !important;
+    height: 170px !important;
+    
+}
+
+
+
+
+
+
+
+
+.team-card:hover{
+background-color: #1c1c1c;
+  box-shadow: 0 0 10px rgb(247 101 17 / 0.8);
+}
+
+
+
+.team-card {
+  
+  transition: transform 0.3s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+}
+
+.team-img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border: 3px solid transparent;
+}
+
+.check-icon {
+  width: 25px;
+  height: 25px;
+  position: absolute;
+  bottom: 5px;
+  right: 5px;
+  box-shadow: 0 0 5px rgb(247 101 17);
+}
+
+.social-btn {
+  border: none;
+  color: #777;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s, color 0.3s;
+  border-radius: 6px;
+}
+
+.social-btn:hover {
+  background-color: rgb(247 101 17) !important;
+  color: white;
+}
+
+.team-card h5 {
+  font-weight: 700;
+}
+
+.team-card p {
+  font-size: 0.85rem;
+  color: #f76511; 
+}
